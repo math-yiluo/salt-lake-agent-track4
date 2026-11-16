@@ -1,0 +1,36 @@
+{
+  "image": "docker.io/lawngaingai/t4-agent@sha256:129bd0011bbe65a48c4dd9ae309445dd5ae26d65e4cc9deb0758e231ab0e5b02",
+  "index_digest": "sha256:129bd0011bbe65a48c4dd9ae309445dd5ae26d65e4cc9deb0758e231ab0e5b02",
+  "platform": "linux/amd64",
+  "platform_manifest_digest": "sha256:794e76dd347ac9f970db9a0fa3c58caf28103b47085336c90ee001ee4be86ee1",
+  "config_digest": "sha256:a6f7e883b963af2e86eb2cf9b030acc46ceccc4c673e8dabdb77555e27325110",
+  "base_image": "docker.io/library/python@sha256:2d44738ebf4ce5f63b9d9ea871e9c7cfdc0426f7b0c97cac915fd88ded1d86bb",
+  "base_provenance": "Submitted BuildKit SLSA v1 buildDefinition.resolvedDependencies",
+  "python_version": "3.13.18",
+  "agent_version": "2.0.0",
+  "interface_version": "2.0",
+  "license": "Apache-2.0",
+  "models": [
+    {
+      "access": "api",
+      "name": "nvidia/nemotron-3-super-120b-a12b",
+      "revision": "rl-030326-fp8",
+      "training_cutoff": "unpublished",
+      "version": "rl-030326-fp8"
+    }
+  ],
+  "submission_zip_sha256": "a5a4af7ed05e107cbb0fed42cf45152811fce65a2ee9a99d7e8f1affc92e9869",
+  "submission_json_sha256": "68ed8e6a0553b310802a247bec6fe488fe9f8a5dab91a9eacfb418963cec1fd7",
+  "descriptor_digest": "sha256:dd5a5c9c96b1d0b1ba3e61051c504a8db83d0d2218f16ce11d053a1d74d70037",
+  "verification_date": "2026-11-16",
+  "upstream": {
+    "track": {
+      "url": "https://github.com/Agenthon-2026/track4-analysis-public.git",
+      "commit": "c15e79d913fdb8d1670f944bd28c5f292312169b"
+    },
+    "toolkit": {
+      "url": "https://github.com/Agenthon-2026/Agenthon2026-public.git",
+      "commit": "03c50a0036aaf72675d353aef4c7c01ca86d1fcf"
+    }
+  }
+}

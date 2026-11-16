@@ -1,0 +1,14 @@
+{
+  "t4agent/__init__.py": "ffb3a541d6d590ae2369dd022dda48d20ad3fb31006feaa01661f9985cc35e20",
+  "t4agent/__main__.py": "a33120b015d5b44d66fb3524830814149b8d8d765314f4f4f696fb9548431161",
+  "t4agent/answer.py": "812eccecd89ab556d2b837b096c6ab00c8bdad66f5bc72db38423fbd80fd212b",
+  "t4agent/claims.py": "e69354204e8ff833ad561c70baebb07cb781d3e7739970f599cbf6d0c60d2703",
+  "t4agent/evidence.py": "98fe22d4c9fa9ae98c4ba52f488a128cd88af39fbbef94d2bb682aeed1631a8f",
+  "t4agent/fitted.py": "0ec37f57349346504607d2d0f7780ad58b5e2d4f390c9534585518d3c6818ba4",
+  "t4agent/llm.py": "d420746a9455a4eb2e3d86f52f44edce8b872ca7cb723c562b47feff883c5252",
+  "t4agent/predict.py": "ed09b68eacc100bd289f4dec2ebccf7970f2ffdae5b9ccf8da2bbb18137cb7d3",
+  "t4agent/reasons.py": "18c0a46406d13696eee86581aee4ac208035e4d11a2216140042e835a0f88c31",
+  "t4agent/retrieval.py": "0e011af6eb1b5f1940a9f1035fe743961381436160d26f844d43f51979663ffb",
+  "t4agent/safety.py": "53214b64058a2634446de119033dc53f44cc2cf829044a6667a0de2970c2db58",
+  "t4agent/unit.py": "e9ad9967df42ecf4d57181be48aaf97c92c5ab7d69c9597f1a4ac160898a7b82"
+}
